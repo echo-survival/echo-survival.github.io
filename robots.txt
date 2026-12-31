@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://echo-survival.github.io/sitemap.xml
